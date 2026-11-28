@@ -24,8 +24,8 @@ export const profile = {
   },
   resumePdf: '#resume',
   portrait: {
-    src: '/assets/portrait.jpg',
-    srcSet: '/assets/portrait.jpg 768w',
+    src: './assets/portrait.jpg',
+    srcSet: './assets/portrait.jpg 768w',
     alt: 'Portrait of Shivay Awasthi',
   },
   interests: ['Applied Generative AI', 'Cloud Computing (AWS)', 'Security-Conscious Backends'],
