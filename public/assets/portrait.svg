@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 960" width="720" height="960">
+  <defs>
+    <radialGradient id="glowRed" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#e5132b" stop-opacity="0.42" />
+      <stop offset="55%" stop-color="#3a0814" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#07070a" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="72%" cy="68%" r="48%">
+      <stop offset="0%" stop-color="#4cc9ff" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#07070a" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e5132b" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#f5f2eb" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#4cc9ff" stop-opacity="0.8" />
+    </linearGradient>
+    <linearGradient id="silhouette" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#171722" />
+      <stop offset="100%" stop-color="#07070a" />
+    </linearGradient>
+  </defs>
+
+  <rect width="720" height="960" fill="#07070a" />
+  <rect width="720" height="960" fill="url(#glowRed)" />
+  <rect width="720" height="960" fill="url(#glowCyan)" />
+
+  <!-- Subtle architectural grid -->
+  <g stroke="#ffffff" stroke-opacity="0.035" stroke-width="1">
+    <line x1="180" y1="0" x2="180" y2="960" />
+    <line x1="360" y1="0" x2="360" y2="960" />
+    <line x1="540" y1="0" x2="540" y2="960" />
+    <line x1="0" y1="240" x2="720" y2="240" />
+    <line x1="0" y1="480" x2="720" y2="480" />
+    <line x1="0" y1="720" x2="720" y2="720" />
+  </g>
+
+  <!-- Stylized studio silhouette & rim light -->
+  <circle cx="360" cy="310" r="108" fill="url(#silhouette)" stroke="url(#rim)" stroke-width="2" />
+  <path d="M170 860 C175 620, 240 505, 360 505 C480 505, 545 620, 550 860 Z" fill="url(#silhouette)" stroke="url(#rim)" stroke-width="2" />
+
+  <!-- Editorial SA Monogram -->
+  <text x="360" y="340" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="78" fill="#f5f2eb" fill-opacity="0.92" letter-spacing="6">SA</text>
+
+  <!-- Film frame corner marks -->
+  <g stroke="#f5f2eb" stroke-opacity="0.35" stroke-width="2" fill="none">
+    <path d="M40 72 L40 40 L72 40" />
+    <path d="M648 40 L680 40 L680 72" />
+    <path d="M40 888 L40 920 L72 920" />
+    <path d="M648 920 L680 920 L680 888" />
+  </g>
+
+  <text x="360" y="886" text-anchor="middle" font-family="monospace" font-size="14" fill="#f5f2eb" fill-opacity="0.45" letter-spacing="6">SHIVAY AWASTHI · CS &amp; DS '28</text>
+</svg>
