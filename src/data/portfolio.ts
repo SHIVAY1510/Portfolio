@@ -270,6 +270,11 @@ export const certifications: Certification[] = [
     name: 'AWS Cloud Practitioner Essentials (Completed; CLF-C02 Prep — EC2, S3, IAM, Pricing, Shared Responsibility)',
     link: 'https://github.com/SHIVAY1510',
   },
+  {
+    issuer: 'SkillEcted',
+    name: 'From Java Beginner to MNC-Ready Developer — Webinar (29 Nov 2026 • ID: 6XVRTXDW)',
+    link: 'https://github.com/SHIVAY1510',
+  },
 ];
 
 export type Skill = { name: string; mono: string; note?: string };
